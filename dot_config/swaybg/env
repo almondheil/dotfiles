@@ -1,4 +1,5 @@
-# relative path to bg from homedir
-BG_PATH="sync/Pictures/Wallpapers/andrew mcintosh/andrew-mcintosh-jellies.jpg"
+WALLPAPER_DIR="sync/Pictures/Wallpapers"
+PICTURE="celeste/ch8-trans-heart.jpg"
+
 # options to pass to swaybg
 OPTS="-m fill"
