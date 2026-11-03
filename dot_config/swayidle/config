@@ -1,2 +1,3 @@
-timeout 300 'niri msg output eDP-1 off' resume 'niri msg output eDP-1 on'
-timeout 480 'systemctl suspend'
+timeout 180 'niri msg output eDP-1 off' resume 'niri msg output eDP-1 on'
+timeout 300 'systemctl suspend'
+before-sleep 'swaylock -f'
