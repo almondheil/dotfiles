@@ -19,6 +19,9 @@ return require("lazy").setup({
   -- Essential plugins
   "nvim-lua/plenary.nvim", -- Utility functions (dependency for many plugins)
 
+  -- Add/change/remove surroundings
+  "tpope/vim-surround",
+
   -- Treesitter for syntax highlighting (load early)
   {
     "nvim-treesitter/nvim-treesitter",
