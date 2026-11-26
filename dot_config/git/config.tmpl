@@ -25,6 +25,7 @@
   lg = log --oneline
   sd = diff --staged
   st = status
+  sw = switch
   tree = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %C(bold blue)<%an>%Creset' --abbrev-commit
   fixup = !git lg --no-merges | fzf | cut -c -7 | xargs -o git commit --fixup
 [pull]
