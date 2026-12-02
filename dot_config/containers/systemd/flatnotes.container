@@ -12,6 +12,7 @@ Environment=FLATNOTES_AUTH_TYPE=none
 # bind-mount, run as my user in the container
 Volume=%h/sync/flatnotes:/data
 UserNS=keep-id
+User=%u
 
 # publish on localhost:8080
 PublishPort=8080:8080
