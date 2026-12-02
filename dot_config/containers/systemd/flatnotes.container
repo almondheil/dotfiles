@@ -1,0 +1,19 @@
+[Unit]
+Description=Flatnotes note server
+
+[Container]
+Image=docker.io/dullage/flatnotes:latest
+# Only pull if the registry image digest differs from the local one
+Pull=newer
+
+# no login, runs locally
+Environment=FLATNOTES_AUTH_TYPE=none
+
+Volume=%h/sync/flatnotes:/data
+PublishPort=8080:8080
+
+[Service]
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
