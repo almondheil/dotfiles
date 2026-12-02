@@ -1,5 +1,4 @@
 require('almond.options')
-require('almond.vimwiki')
 
 --- lazy.nvim, snazzy plugin manager
 require('almond.lazy')

@@ -85,11 +85,6 @@ return require("lazy").setup({
     "Myzel394/easytables.nvim",
   },
 
-  -- Vimwiki
-  {
-    "vimwiki/vimwiki",
-  },
-
   -- Theme (load last after all functionality is configured)
   {
     "sainnhe/everforest",
