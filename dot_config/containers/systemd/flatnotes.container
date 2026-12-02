@@ -17,6 +17,11 @@ User=%u
 # publish on localhost:8080
 PublishPort=8080:8080
 
+# force using fuse-overlayfs
+# per podman performance docs, "Creating a container takes significantly longer with native overlayfs than fuse-overlayfs"
+# when a custom user NS is used with a rootless container.
+PodmanArgs=--storage-driver=overlay --storage-opt overlay.mount_program=/usr/bin/fuse-overlayfs
+
 [Service]
 Restart=on-failure
 
