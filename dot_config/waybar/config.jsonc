@@ -1,9 +1,19 @@
 {
   "layer": "top", // Put bar on layer above any windows
   "position": "top", // Waybar position (top|bottom|left|right)
-  "modules-left": ["niri/workspaces"],
-  "modules-center": ["clock"],
-  "modules-right": ["idle_inhibitor", "pulseaudio", "backlight", "battery", "tray"],
+  "modules-left": [
+    "niri/workspaces"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "idle_inhibitor",
+    "pulseaudio",
+    "backlight",
+    "battery",
+    "tray"
+  ],
 
   // Modules configuration
   "niri/workspaces": {
