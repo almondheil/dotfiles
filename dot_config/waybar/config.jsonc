@@ -12,6 +12,7 @@
     "pulseaudio",
     "backlight",
     "battery",
+    "power-profiles-daemon",
     "tray"
   ],
 
@@ -54,6 +55,17 @@
     },
     "format": " {percent}",
     "justify": "center"
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "tooltip-format": "Power profile: {profile}",
+    "tooltip": true,
+    "format-icons": {
+      "default": "",
+      "performance": "",
+      "balanced": "",
+      "power-saver": ""
+    }
   },
   "battery": {
     "states": {

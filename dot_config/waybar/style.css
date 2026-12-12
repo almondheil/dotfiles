@@ -29,6 +29,7 @@ window#waybar {
  * TODO: if I can make this "all left and right children" via css selectors, thatd be good */
 #clock,
 #date,
+#power-profiles-daemon,
 #battery,
 #cpu,
 #memory,
@@ -48,6 +49,16 @@ window#waybar {
      * the sizes go from the top clockwise btw */
     padding: 2px 5px 5px 5px;
     margin: 0 5px 0 5px;
+}
+
+/* battery and power-profiles-daemon appear next to each other,
+   skooch them up next to each other to look like a single element */
+#power-profiles-daemon {
+  padding-left: 0;
+  margin-left: 0;
+}
+#battery {
+  padding-right: 0;
 }
 
 @keyframes blink {
