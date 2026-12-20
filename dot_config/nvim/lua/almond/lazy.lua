@@ -85,6 +85,11 @@ return require("lazy").setup({
     "Myzel394/easytables.nvim",
   },
 
+  -- Transparent background
+  {
+    "xiyaowong/transparent.nvim"
+  },
+
   -- Theme (load last after all functionality is configured)
   {
     "sainnhe/everforest",

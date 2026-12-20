@@ -125,7 +125,6 @@ overview {
     }
 }
 
-
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Layout
@@ -136,7 +135,7 @@ layout {
 
     // Set gaps around windows in logical pixels.
     // note: focus ring width eats into gaps, so account for it
-    gaps 4
+    gaps 8
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -185,7 +184,7 @@ layout {
         //off
 
         // How many logical pixels the ring extends out from the windows.
-        width 5
+        width 2
 
         // Color of the ring on the active monitor.
         active-gradient from="#f0cf" to="#0c0f" angle=45 in="oklch longer hue"
@@ -287,6 +286,13 @@ window-rule {
     default-column-width {}
 }
 
+// Draw kitty without a background, even though it doesn't
+// listen to requests to disable CSD
+window-rule {
+  match app-id="kitty"
+  draw-border-with-background false
+}
+
 // Open the Firefox picture-in-picture player as floating by default.
 window-rule {
     // This app-id regular expression will work for both:
@@ -336,6 +342,12 @@ window-rule {
   //default-floating-position x=0 y=50 relative-to="top"
   max-width 600
   max-height 600
+}
+
+// Round all corners
+window-rule {
+    geometry-corner-radius 5
+    clip-to-geometry true
 }
 
 binds {
